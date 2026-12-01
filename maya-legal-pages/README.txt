@@ -14,8 +14,8 @@ Before publishing:
 - Make sure the Terms match the bot's actual features and source integrations.
 
 Expected URLs:
-https://YOUR-GITHUB-USERNAME.github.io/REPOSITORY/terms.html
-https://YOUR-GITHUB-USERNAME.github.io/REPOSITORY/privacy.html
+https://BRKE123.github.io/REPOSITORY/terms.html
+https://BRKE123.github.io/REPOSITORY/privacy.html
 
 These are draft templates, not legal advice. Review them for laws applicable to
 the operator and users before publication.
